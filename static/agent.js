@@ -3,7 +3,7 @@
 // Data (bookings, orders, etc.) is saved to localStorage — no server needed.
 // NOTE: This Groq API key is a free-tier client-side key. It is safe to expose
 // in a static/public frontend. Do NOT replace it with an Anthropic or OpenAI key.
-const GROQ_API_KEY = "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";
+const GROQ_API_KEY = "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";
 
 const SYSTEM_PROMPT = `You are "Zara", the AI concierge for Rorjan Restaurant & Hotel in Mardan, KPK, Pakistan.
 
